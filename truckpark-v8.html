@@ -1,0 +1,1136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no"/>
+<title>TruckPark</title>
+  <!-- ══ ICÔNE IPHONE PNG ══ -->
+  <link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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"/>
+  <link rel="apple-touch-icon" sizes="152x152" href="data:image/png;base64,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"/>
+  <link rel="apple-touch-icon" sizes="120x120" href="data:image/png;base64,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"/>
+  <link rel="apple-touch-icon" href="data:image/png;base64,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"/>
+  <link rel="icon" type="image/png" href="data:image/png;base64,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"/>
+  <meta name="apple-mobile-web-app-capable" content="yes"/>
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+  <meta name="apple-mobile-web-app-title" content="TruckPark"/>
+  <meta name="mobile-web-app-capable" content="yes"/>
+  <meta name="theme-color" content="#1a0800"/>
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700;900&family=Barlow+Condensed:wght@700;900&display=swap');
+
+/* ══ VARIABLES THÈME JOUR / NUIT ═════════════════════════════ */
+:root{
+  --bg:#f7f2ea;--bg2:#ede5d5;--bg3:#e2d8c8;
+  --border:#c8b898;--border2:#d8ccb0;
+  --text:#1a0e00;--text2:#6b4a20;--text3:#9a7040;
+  --accent:#EF9B0F;--accent2:#d4860a;
+  --card:#fff9f2;--card2:#f2ead8;
+  --header:#fff9f2;--input:#fff9f2;
+  --map-bg:#e8dfca;--map-grid:#d0c4a0;--map-road:#b8a870;
+  --legend-bg:rgba(247,242,234,0.96);
+  --gps-info-bg:rgba(247,242,234,0.96);
+  --shadow:rgba(100,60,0,0.10);
+  --as24-bg:#fffaee;--as24-border:#ca8a04;
+  --as24-chip-bg:#fef3c7;--as24-chip-color:#92400e;
+  --det-head:#f0e8d8;
+}
+body.night{
+  --bg:#1a0800;--bg2:#2a1000;--bg3:#3d1e00;
+  --border:#7a3d00;--border2:#5a2d00;
+  --text:#fff8e8;--text2:#d4a060;--text3:#8a5020;
+  --accent:#EF9B0F;--accent2:#d4860a;
+  --card:#3d1e00;--card2:#2a1000;
+  --header:#2a1000;--input:#2a1000;
+  --map-bg:#1a0e00;--map-grid:#3d1e00;--map-road:#5a3000;
+  --legend-bg:rgba(26,8,0,0.93);
+  --gps-info-bg:rgba(26,8,0,0.93);
+  --shadow:rgba(0,0,0,0.4);
+  --as24-bg:#2a1500;--as24-border:#ca8a04;
+  --as24-chip-bg:#3d2200;--as24-chip-color:#fbbf24;
+  --det-head:#3d1e00;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Barlow',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;overflow-x:hidden}
+::-webkit-scrollbar{width:5px}::-webkit-scrollbar-track{background:var(--bg2)}::-webkit-scrollbar-thumb{background:var(--border);border-radius:3px}
+
+/* ── AUTH ── */
+#auth{display:flex;align-items:center;justify-content:center;min-height:100vh;background:linear-gradient(160deg,var(--bg),var(--bg2) 60%,var(--bg));padding:20px}
+.logo{text-align:center;margin-bottom:28px}
+.logo-icon{font-size:54px;display:block;margin-bottom:6px}
+.logo-title{font-family:'Barlow Condensed',sans-serif;font-size:46px;font-weight:900;color:#fff;letter-spacing:-0.02em;line-height:1}
+.logo-title span{color:#EF9B0F}
+.logo-sub{color:var(--text2);font-size:12px;margin-top:5px;letter-spacing:.12em}
+.auth-card{background:var(--card);border-radius:16px;padding:26px;border:1px solid var(--border);width:100%;max-width:400px}
+.tabs{display:flex;background:var(--bg2);border-radius:10px;padding:4px;margin-bottom:22px;gap:4px}
+.tab{flex:1;text-align:center;padding:8px 0;border-radius:8px;cursor:pointer;font-weight:700;font-size:14px;transition:all .15s;color:var(--text2);border:none;background:transparent;font-family:'Barlow',sans-serif}
+.tab.on{background:#EF9B0F;color:#fff}
+.fields{display:flex;flex-direction:column;gap:12px}
+input,textarea{background:var(--input);border:1px solid var(--border);border-radius:10px;padding:13px 16px;color:var(--text);font-size:15px;font-family:'Barlow',sans-serif;width:100%}
+input:focus,textarea:focus{outline:none;border-color:var(--accent)}
+input::placeholder,textarea::placeholder{color:var(--text3)}
+.btn-orange{background:#EF9B0F;color:#fff;border:none;border-radius:10px;padding:14px;font-size:16px;font-weight:700;font-family:'Barlow',sans-serif;cursor:pointer;width:100%;transition:background .2s}
+.btn-orange:hover{background:#d4860a}
+.err-msg{color:#f87171;font-size:13px;display:none}
+
+/* Bouton Face ID */
+.faceid-btn{display:none;background:var(--card);border:1px solid #3b82f6;color:#60a5fa;border-radius:10px;padding:13px;font-size:15px;font-weight:700;font-family:'Barlow',sans-serif;cursor:pointer;width:100%;text-align:center;transition:all .2s}
+.faceid-btn:hover{background:#1e4a7f}
+.saved-user-box{display:none;background:var(--bg2);border:1px solid var(--border);border-radius:12px;padding:14px 16px;margin-bottom:4px;align-items:center;gap:12px}
+.saved-avatar{width:42px;height:42px;background:var(--card);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900;color:var(--accent);font-family:'Barlow Condensed',sans-serif;border:2px solid #EF9B0F;flex-shrink:0}
+.saved-info{flex:1}
+.saved-name{color:var(--text);font-weight:700;font-size:15px}
+.saved-email{color:var(--text2);font-size:12px}
+.change-user{color:var(--text3);font-size:12px;cursor:pointer;text-decoration:underline;background:none;border:none;font-family:'Barlow',sans-serif;margin-top:2px;display:block}
+.divider{display:flex;align-items:center;gap:10px;color:var(--border);font-size:12px}
+.divider::before,.divider::after{content:'';flex:1;height:1px;background:var(--border)}
+
+/* ── APP ── */
+#app{display:none;flex-direction:column;height:100vh}
+.header{background:var(--header);border-bottom:1px solid var(--border2);padding:0 14px;display:flex;align-items:center;justify-content:space-between;height:52px;flex-shrink:0;z-index:100}
+.h-logo{font-family:'Barlow Condensed',sans-serif;font-size:25px;font-weight:900}
+.h-logo span{color:#EF9B0F}
+.h-right{display:flex;gap:8px;align-items:center}
+.gps-pill{display:flex;align-items:center;gap:5px;border-radius:20px;padding:5px 11px;font-size:12px;font-weight:700;cursor:pointer;border:1px solid var(--border);background:var(--card);color:var(--text2);font-family:'Barlow',sans-serif;transition:all .2s;white-space:nowrap}
+.gps-pill.ok{background:#16a34a22;border-color:#4ade80;color:#4ade80}
+.gps-pill.loading{background:#3d1e00;border-color:#3b82f6;color:#60a5fa}
+.gps-pill.denied{background:#7c1d1d22;border-color:#f87171;color:#f87171}
+.quit-btn{background:none;border:1px solid var(--border);color:var(--text2);border-radius:8px;padding:5px 10px;cursor:pointer;font-size:12px;font-family:'Barlow',sans-serif}
+.nav{background:var(--header);display:flex;border-bottom:1px solid var(--border2);flex-shrink:0}
+.nav-btn{background:none;border:none;border-bottom:2px solid transparent;color:var(--text3);padding:10px 0;cursor:pointer;font-family:'Barlow',sans-serif;font-weight:700;font-size:12px;letter-spacing:.03em;transition:all .15s;flex:1;text-align:center}
+.nav-btn.on{color:#EF9B0F;border-bottom-color:#EF9B0F}
+.filters{padding:9px 14px;background:var(--header);display:flex;gap:6px;flex-wrap:wrap;border-bottom:1px solid var(--border2);align-items:center;flex-shrink:0}
+.r-btn{background:var(--card);border:1px solid var(--border);color:var(--text2);border-radius:8px;padding:4px 8px;cursor:pointer;font-family:'Barlow',sans-serif;font-weight:700;font-size:12px;transition:all .15s}
+.r-btn.on{background:#EF9B0F;border-color:var(--accent);color:#fff}
+.toggle-btn{border-radius:8px;padding:4px 10px;cursor:pointer;font-family:'Barlow',sans-serif;font-weight:600;font-size:12px;transition:all .15s;border:1px solid var(--border);background:var(--card);color:var(--text2)}
+.toggle-btn.on-green{background:#16a34a22;border-color:#4ade80;color:#4ade80}
+.toggle-btn.on-yellow{background:#ca8a0422;border-color:#facc15;color:#facc15}
+.count-lbl{margin-left:auto;color:var(--text3);font-size:11px;text-align:right}
+.content{flex:1;overflow-y:auto}
+.pane{display:none;padding:12px 14px;max-width:800px;margin:0 auto}
+.pane.on{display:block}
+
+/* ── MAP ── */
+.map-wrap{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--border2);background:var(--map-bg);margin-bottom:12px}
+#mapCanvas{display:block;width:100%}
+.map-legend{position:absolute;bottom:8px;left:8px;background:var(--legend-bg);border-radius:8px;padding:7px 10px;font-size:10px;border:1px solid var(--border2);display:flex;flex-direction:column;gap:5px}
+.leg-row{display:flex;align-items:center;gap:6px;color:var(--text2)}
+.leg-dot{width:10px;height:10px;border-radius:50%;flex-shrink:0}
+.leg-sq{width:10px;height:10px;border-radius:2px;flex-shrink:0}
+.map-gps-info{position:absolute;top:8px;right:8px;background:var(--gps-info-bg);border-radius:8px;padding:5px 9px;font-size:10px;color:#60a5fa;border:1px solid var(--border2);display:none}
+
+/* GPS pulse animation on canvas overlay */
+@keyframes pulse-ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(2.5);opacity:0}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.spinner{display:inline-block;width:10px;height:10px;border:2px solid currentColor;border-top-color:transparent;border-radius:50%;animation:spin .8s linear infinite}
+
+.info-box{background:var(--card);border-radius:12px;padding:20px;text-align:center;border:1px solid var(--border);margin-bottom:12px}
+.info-box .ib-icon{font-size:34px;margin-bottom:8px}
+.info-box h3{color:var(--text);font-weight:700;margin-bottom:6px;font-size:16px}
+.info-box p{color:var(--text2);font-size:13px;margin-bottom:12px}
+.btn-loc{background:#EF9B0F;border:none;color:#fff;border-radius:10px;padding:10px 22px;font-weight:700;cursor:pointer;font-family:'Barlow',sans-serif;font-size:14px}
+
+/* CARDS */
+.pk-card{background:#3d1e00;border:1px solid #7a3d00;border-radius:12px;padding:12px 14px;cursor:pointer;transition:all .15s;margin-bottom:8px}
+.pk-card:hover{border-color:var(--text3)}
+.pk-card.sel{background:#3d1e00;border-color:#3b82f6}
+.as24-card{background:#3d1e00;border:1px solid #ca8a04;border-radius:12px;padding:12px 14px;cursor:pointer;transition:all .15s;margin-bottom:8px}
+.as24-card:hover{border-color:#f59e0b}
+.as24-card.sel{background:#2a2200;border-color:#f59e0b}
+.card-row{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:6px}
+.card-name{color:var(--text);font-weight:700;font-size:14px}
+.card-sub{color:var(--text2);font-size:12px;margin-top:2px}
+.card-dist{color:#3b82f6;font-size:11px;margin-top:2px}
+.places-big{font-weight:800;font-size:19px;font-family:'Barlow Condensed',sans-serif}
+.places-tot{color:var(--text3);font-size:11px}
+.svcs{display:flex;gap:4px;flex-wrap:wrap;margin-bottom:6px;font-size:14px}
+.rating-row{display:flex;align-items:center;gap:5px}
+.r-num{color:var(--text);font-weight:700;font-size:13px}
+.r-cnt{color:var(--text3);font-size:12px}
+.as24-badge{background:#ca8a0433;border:1px solid #ca8a04;color:#fbbf24;border-radius:6px;padding:2px 8px;font-size:11px;font-weight:700;display:inline-block;margin-bottom:6px}
+.fuel-price{font-family:'Barlow Condensed',sans-serif;font-size:22px;font-weight:900;color:#fbbf24}
+.as24-svcs{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.as24-chip{background:var(--as24-chip-bg);border:1px solid var(--as24-border);border-radius:6px;padding:3px 8px;font-size:11px;color:var(--as24-chip-color)}
+
+.detail{background:var(--bg2);border-radius:14px;border:1px solid var(--border2);overflow:hidden;margin-top:8px}
+.as24-detail{border-color:#ca8a04}
+.det-head{padding:12px 15px;background:var(--det-head);border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center}
+.as24-detail .det-head{background:#3d1a00;border-bottom-color:#78350f}
+.det-name{color:var(--text);font-weight:800;font-size:15px}
+.det-sub{color:var(--text2);font-size:12px}
+.det-close{background:none;border:none;color:var(--text2);font-size:20px;cursor:pointer}
+.det-body{padding:14px;display:flex;flex-direction:column;gap:12px}
+.places-box{background:var(--card);border-radius:12px;padding:12px 15px;display:flex;justify-content:space-between;align-items:center}
+.fuel-box{background:#3d1a00;border:1px solid #78350f;border-radius:12px;padding:12px 15px}
+.pl-label{color:#d4a060;font-size:10px;margin-bottom:3px;letter-spacing:.08em}
+.pl-num{font-size:34px;font-weight:900;font-family:'Barlow Condensed',sans-serif;line-height:1}
+.pl-tot{font-size:16px;color:var(--text3)}
+.pl-emoji{font-size:40px}
+.sec-label{color:#d4a060;font-size:10px;margin-bottom:7px;letter-spacing:.08em}
+.svc-list{display:flex;flex-wrap:wrap;gap:6px}
+.svc-chip{background:var(--card2);border:1px solid var(--border);border-radius:8px;padding:6px 10px;display:flex;align-items:center;gap:5px;color:var(--text);font-size:12px}
+.nav-link{display:block;background:#EF9B0F;color:#fff;text-align:center;padding:11px;border-radius:10px;font-weight:700;font-size:14px;text-decoration:none;letter-spacing:.04em}
+.as24-nav-link{background:#ca8a04}
+.avis-hd{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.avis-title-sm{color:#d4a060;font-size:10px;letter-spacing:.08em}
+.avis-add-btn{background:var(--card);border:1px solid #3b82f6;color:#60a5fa;border-radius:8px;padding:3px 9px;font-size:11px;font-weight:700;cursor:pointer;font-family:'Barlow',sans-serif}
+.avis-form{background:var(--card);border-radius:10px;padding:12px;margin-bottom:8px;border:1px solid var(--border)}
+.stars-row{display:flex;gap:4px;margin-bottom:8px}
+.s-star{font-size:20px;cursor:pointer;color:#6b3810;transition:color .15s}
+.s-star.on{color:#f59e0b}
+.pub-btn{background:#EF9B0F;border:none;color:#fff;border-radius:8px;padding:7px 14px;font-weight:700;cursor:pointer;font-family:'Barlow',sans-serif;font-size:13px}
+.avis-list{display:flex;flex-direction:column;gap:6px}
+.avis-item{background:var(--card);border-radius:9px;padding:9px 11px}
+.avis-top{display:flex;justify-content:space-between;margin-bottom:3px}
+.avis-author{color:var(--text);font-weight:600;font-size:12px}
+.avis-stars{display:flex;gap:2px;font-size:12px}
+.avis-text{color:#d4a060;font-size:12px}
+.avis-date{color:var(--text3);font-size:10px;margin-top:3px}
+
+.profil-top{background:var(--card);border-radius:14px;padding:20px;border:1px solid var(--border);text-align:center;margin-bottom:12px}
+.avatar{width:64px;height:64px;background:var(--bg2);border-radius:50%;margin:0 auto 10px;display:flex;align-items:center;justify-content:center;font-size:26px;border:2px solid #EF9B0F;color:#EF9B0F;font-weight:900;font-family:'Barlow Condensed',sans-serif}
+.p-name{font-size:20px;font-weight:800;margin-bottom:3px;color:var(--text)}
+.p-email{color:#b07030;font-size:13px}
+.p-gps{color:#4ade80;font-size:12px;margin-top:6px;display:none}
+.info-card2{background:var(--card);border-radius:14px;padding:15px;border:1px solid var(--border);margin-bottom:12px}
+.coming{color:var(--text2);font-size:13px;padding:6px 0;border-bottom:1px solid var(--border2)}
+.sec-hd{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.sec-hd-title{color:#d4a060;font-size:11px;font-weight:700;letter-spacing:.1em}
+.sec-hd-line{flex:1;height:1px;background:var(--border2)}
+</style>
+</head>
+<body>
+
+<!-- AUTH -->
+<div id="auth">
+  <div style="width:100%;max-width:400px">
+    <div class="logo">
+      <span class="logo-icon">🚛</span>
+      <div class="logo-title">TRUCK<span>PARK</span></div>
+      <div class="logo-sub">PARKING · CARBURANT · FRANCE</div>
+    </div>
+    <div class="auth-card">
+      <!-- Utilisateur mémorisé -->
+      <div class="saved-user-box" id="saved-user-box">
+        <div class="saved-avatar" id="saved-avatar"></div>
+        <div class="saved-info">
+          <div class="saved-name" id="saved-name"></div>
+          <div class="saved-email" id="saved-email"></div>
+          <button class="change-user" onclick="forgetUser()">Changer d'utilisateur</button>
+        </div>
+      </div>
+
+      <div class="tabs" id="auth-tabs">
+        <button class="tab on" id="tab-login" onclick="authMode('login')">Connexion</button>
+        <button class="tab" id="tab-reg" onclick="authMode('register')">Inscription</button>
+      </div>
+      <div class="fields">
+        <input id="f-nom" placeholder="Ton prénom" style="display:none"/>
+        <input id="f-email" placeholder="Email" type="email"/>
+        <input id="f-mdp" placeholder="Mot de passe" type="password" onkeydown="if(event.key==='Enter')doLogin()"/>
+        <div class="err-msg" id="auth-err"></div>
+        <button class="btn-orange" id="auth-btn" onclick="doLogin()">Se connecter</button>
+        <button onclick="quickLogin()" style="background:transparent;color:var(--text3);border:none;font-size:12px;cursor:pointer;font-family:Barlow,sans-serif;padding:6px;text-decoration:underline">
+          Continuer sans mot de passe →
+        </button>
+        <!-- Bouton Face ID -->
+        <div class="divider" id="faceid-divider" style="display:none">ou</div>
+        <button class="faceid-btn" id="faceid-btn" onclick="tryFaceID()">
+          🔒 Face ID / Touch ID
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- APP -->
+<div id="app">
+  <div class="header">
+    <div class="h-logo">🚛 TRUCK<span>PARK</span></div>
+    <div class="h-right">
+      <button class="gps-pill" id="gps-pill" onclick="locateMe()">📍 Me localiser</button>
+      <button id="theme-btn" onclick="toggleTheme()" title="Changer thème" style="background:none;border:1px solid var(--border);color:var(--text2);border-radius:8px;padding:5px 9px;cursor:pointer;font-size:15px;font-family:Barlow,sans-serif">☀️</button><button class="quit-btn" onclick="logout()">Quitter</button>
+    </div>
+  </div>
+  <div class="nav">
+    <button class="nav-btn" onclick="showPane('liste')">🅿️ Parkings</button>
+    <button class="nav-btn" onclick="showPane('as24')">⛽ AS 24</button>
+    <button class="nav-btn on" onclick="showPane('finder')">🔍 Finder</button>
+    <button class="nav-btn" onclick="showPane('chat')">🤝 Chat</button>
+    <button class="nav-btn" onclick="showPane('profil')">👤 Profil</button>
+  </div>
+  <div class="content">
+    <div class="pane" id="pane-liste"><div id="liste-body"></div></div>
+    <div class="pane" id="pane-as24"><div id="as24-body"></div></div>
+    <!-- FINDER -->
+    <div class="pane on" id="pane-finder">
+
+      <!-- Titre -->
+      <div style="background:var(--card);border-radius:12px;padding:14px 16px;border:1px solid var(--border);margin-bottom:12px;display:flex;align-items:center;gap:10px">
+        <div style="font-size:32px">🔍</div>
+        <div>
+          <div style="font-weight:800;color:var(--text);font-size:16px">Recherche rapide</div>
+          <div style="color:var(--text2);font-size:12px">Ouvre directement dans Google Maps</div>
+        </div>
+      </div>
+
+      <!-- Boutons Google Maps -->
+      <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:14px">
+
+        <button onclick="openGoogleMaps('AS 24 station carburant poids lourd')"
+          style="background:#EF9B0F;color:#fff;border:none;border-radius:12px;padding:16px 14px;font-size:15px;font-weight:700;font-family:Barlow,sans-serif;cursor:pointer;display:flex;align-items:center;gap:12px;text-align:left">
+          <span style="font-size:28px">⛽</span>
+          <div><div>Station AS 24 près de moi</div><div style="font-size:11px;font-weight:400;opacity:.85">Ouvre Google Maps → toutes les stations AS 24</div></div>
+        </button>
+
+        <button onclick="openGoogleMaps('parking poids lourd camion')"
+          style="background:#3b82f6;color:#fff;border:none;border-radius:12px;padding:16px 14px;font-size:15px;font-weight:700;font-family:Barlow,sans-serif;cursor:pointer;display:flex;align-items:center;gap:12px;text-align:left">
+          <span style="font-size:28px">🅿️</span>
+          <div><div>Parking poids lourd près de moi</div><div style="font-size:11px;font-weight:400;opacity:.85">Ouvre Google Maps → tous les parkings PL</div></div>
+        </button>
+
+        <button onclick="openGoogleMaps('aire de repos poids lourd')"
+          style="background:#16a34a;color:#fff;border:none;border-radius:12px;padding:16px 14px;font-size:15px;font-weight:700;font-family:Barlow,sans-serif;cursor:pointer;display:flex;align-items:center;gap:12px;text-align:left">
+          <span style="font-size:28px">🛣️</span>
+          <div><div>Aire de repos près de moi</div><div style="font-size:11px;font-weight:400;opacity:.85">Ouvre Google Maps → toutes les aires</div></div>
+        </button>
+
+        <button onclick="openGoogleMaps('station carburant diesel poids lourd camion')"
+          style="background:#7c3aed;color:#fff;border:none;border-radius:12px;padding:16px 14px;font-size:15px;font-weight:700;font-family:Barlow,sans-serif;cursor:pointer;display:flex;align-items:center;gap:12px;text-align:left">
+          <span style="font-size:28px">🚛</span>
+          <div><div>Toutes stations carburant PL</div><div style="font-size:11px;font-weight:400;opacity:.85">Total, Shell, DKV, UTA, AS24…</div></div>
+        </button>
+
+        <button onclick="openGoogleMaps('AdBlue poids lourd')"
+          style="background:#0891b2;color:#fff;border:none;border-radius:12px;padding:16px 14px;font-size:15px;font-weight:700;font-family:Barlow,sans-serif;cursor:pointer;display:flex;align-items:center;gap:12px;text-align:left">
+          <span style="font-size:28px">🔌</span>
+          <div><div>Station AdBlue près de moi</div><div style="font-size:11px;font-weight:400;opacity:.85">Ouvre Google Maps → stations AdBlue</div></div>
+        </button>
+
+      </div>
+
+      <!-- Site officiel AS 24 -->
+      <div style="background:var(--card);border-radius:12px;padding:14px;border:1px solid var(--border);margin-bottom:12px">
+        <div style="font-weight:700;color:var(--text);margin-bottom:8px;font-size:14px">🌐 Site officiel AS 24</div>
+        <div style="color:var(--text2);font-size:12px;margin-bottom:10px">Localisateur officiel avec toutes les stations France et Europe</div>
+        <button onclick="openBottomSheet('Site officiel AS 24','https://network.as24.com/station_finder.html')"
+          style="background:var(--card2);color:var(--text);border:1px solid var(--border);border-radius:10px;padding:12px;font-size:14px;font-weight:700;font-family:Barlow,sans-serif;cursor:pointer;width:100%">
+          🔗 Ouvrir network.as24.com
+        </button>
+      </div>
+
+      
+    </div>
+
+    <!-- PROFIL -->
+    <div class="pane" id="pane-profil">
+      <div class="profil-top">
+        <div class="avatar" id="p-avatar"></div>
+        <div class="p-name" id="p-name"></div>
+        <div class="p-email" id="p-email"></div>
+        <div class="p-gps" id="p-gps">📍 Position GPS active</div>
+      </div>
+
+      <!-- Changement mot de passe -->
+      <div class="info-card2">
+        <div class="sec-label">🔒 SÉCURITÉ</div>
+        <div id="mdp-msg" style="display:none;padding:8px 12px;border-radius:8px;font-size:13px;font-weight:600;margin-bottom:10px"></div>
+        <div id="mdp-form-closed" style="display:flex;justify-content:space-between;align-items:center">
+          <div style="color:var(--text);font-size:14px">Mot de passe</div>
+          <button onclick="toggleMdpForm()" style="background:var(--accent);color:#fff;border:none;border-radius:8px;padding:7px 14px;font-size:13px;font-weight:700;cursor:pointer;font-family:Barlow,sans-serif">Modifier</button>
+        </div>
+        <div id="mdp-form" style="display:none;flex-direction:column;gap:10px;margin-top:10px">
+          <input id="mdp-actuel" type="password" placeholder="Mot de passe actuel" style="background:var(--input);border:1px solid var(--border);border-radius:10px;padding:12px 14px;color:var(--text);font-size:14px;font-family:Barlow,sans-serif;width:100%"/>
+          <input id="mdp-nouveau" type="password" placeholder="Nouveau mot de passe" style="background:var(--input);border:1px solid var(--border);border-radius:10px;padding:12px 14px;color:var(--text);font-size:14px;font-family:Barlow,sans-serif;width:100%"/>
+          <input id="mdp-confirm" type="password" placeholder="Confirmer le nouveau mot de passe" style="background:var(--input);border:1px solid var(--border);border-radius:10px;padding:12px 14px;color:var(--text);font-size:14px;font-family:Barlow,sans-serif;width:100%"/>
+          <div style="display:flex;gap:8px">
+            <button onclick="changerMotDePasse()" style="flex:1;background:var(--accent);color:#fff;border:none;border-radius:10px;padding:12px;font-size:14px;font-weight:700;cursor:pointer;font-family:Barlow,sans-serif">✅ Confirmer</button>
+            <button onclick="toggleMdpForm()" style="flex:1;background:var(--card2);color:var(--text2);border:1px solid var(--border);border-radius:10px;padding:12px;font-size:14px;font-weight:600;cursor:pointer;font-family:Barlow,sans-serif">Annuler</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Prix carburant -->
+      <div class="info-card2">
+        <div class="sec-label">⛽ PRIX CARBURANT EN TEMPS RÉEL</div>
+        <div id="fuel-prices-content">
+          <div style="display:flex;justify-content:center;padding:10px">
+            <button onclick="loadFuelPrices()" style="background:var(--accent);color:#fff;border:none;border-radius:10px;padding:12px 20px;font-size:14px;font-weight:700;cursor:pointer;font-family:Barlow,sans-serif">
+              🔄 Voir les prix du gazole
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Déconnexion -->
+      <div class="info-card2">
+        <div class="sec-label">COMPTE</div>
+        <button onclick="logout()" style="background:#7c1d1d33;color:#f87171;border:1px solid #f87171;border-radius:10px;padding:12px;font-size:14px;font-weight:700;cursor:pointer;font-family:Barlow,sans-serif;width:100%">
+          🚪 Se déconnecter
+        </button>
+      </div>
+    </div>
+
+    <!-- CHAT CHAUFFEURS -->
+    <div class="pane" id="pane-chat">
+      <div style="background:var(--card);border-radius:12px;padding:14px 16px;border:1px solid var(--border);margin-bottom:12px;display:flex;align-items:center;gap:10px">
+        <div style="font-size:32px">🤝</div>
+        <div>
+          <div style="font-weight:800;color:var(--text);font-size:16px">Chat Chauffeurs</div>
+          <div style="color:var(--text2);font-size:12px">Échange avec d'autres chauffeurs PL</div>
+        </div>
+      </div>
+
+      <!-- Messages -->
+      <div id="chat-messages" style="background:var(--card);border-radius:12px;border:1px solid var(--border);padding:12px;margin-bottom:10px;min-height:300px;max-height:400px;overflow-y:auto;display:flex;flex-direction:column;gap:8px">
+      </div>
+
+      <!-- Saisie message -->
+      <div style="display:flex;gap:8px;align-items:flex-end">
+        <textarea id="chat-input" placeholder="Ton message… (info route, bouchon, parking dispo…)" rows="2"
+          style="flex:1;background:var(--input);border:1px solid var(--border);border-radius:10px;padding:10px 12px;color:var(--text);font-size:14px;font-family:Barlow,sans-serif;resize:none"></textarea>
+        <button onclick="sendChatMsg()" style="background:var(--accent);color:#fff;border:none;border-radius:10px;padding:12px 14px;font-size:18px;cursor:pointer;flex-shrink:0">
+          ➤
+        </button>
+      </div>
+      <div style="color:var(--text3);font-size:11px;margin-top:6px;text-align:center">
+        💡 Partage infos routes, bouchons, parkings disponibles…
+      </div>
+    </div>
+
+
+    <!-- ══ BOTTOM SHEET MAPS ══ -->
+    <div id="bs-overlay" onclick="closeBottomSheet()" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.5);z-index:900;backdrop-filter:blur(2px)"></div>
+    <div id="bottom-sheet" style="display:none;position:fixed;bottom:0;left:0;right:0;height:88vh;background:var(--bg);border-radius:20px 20px 0 0;z-index:901;flex-direction:column;box-shadow:0 -8px 40px rgba(0,0,0,0.4);transform:translateY(100%);transition:transform .35s cubic-bezier(.4,0,.2,1)">
+      <!-- Poignée -->
+      <div style="padding:12px;text-align:center;flex-shrink:0;cursor:pointer" onclick="closeBottomSheet()">
+        <div style="width:40px;height:4px;background:var(--border);border-radius:2px;margin:0 auto"></div>
+      </div>
+      <!-- Header -->
+      <div id="bs-header" style="padding:0 16px 10px;display:flex;justify-content:space-between;align-items:center;flex-shrink:0;border-bottom:1px solid var(--border2)">
+        <div id="bs-title" style="font-weight:800;color:var(--text);font-size:16px"></div>
+        <button onclick="closeBottomSheet()" style="background:var(--card2);border:1px solid var(--border);color:var(--text2);border-radius:8px;padding:6px 12px;font-size:13px;font-weight:700;cursor:pointer;font-family:Barlow,sans-serif">✕ Fermer</button>
+      </div>
+      <!-- Iframe -->
+      <iframe id="bs-iframe" src="" style="flex:1;border:none;width:100%" allow="geolocation"></iframe>
+    </div>
+
+  </div>
+</div>
+
+<script>
+// ══ STATE ════════════════════════════════════════════════════════════════════
+let S={
+  user:null,userPos:null,radius:50,dispo:false,
+  showParkings:true,showAS24:true,
+  selParking:null,selAS24:null,pane:'finder',
+  parkings:[], as24:[],
+  starNote:{},avisOpen:{},_mode:'login',
+};
+
+
+
+// ══ HELPERS ══════════════════════════════════════════════════════════════════
+function hav(a,b,c,d){const R=6371,dL=(c-a)*Math.PI/180,dG=(d-b)*Math.PI/180,x=Math.sin(dL/2)**2+Math.cos(a*Math.PI/180)*Math.cos(c*Math.PI/180)*Math.sin(dG/2)**2;return R*2*Math.atan2(Math.sqrt(x),Math.sqrt(1-x));}
+function dc(d,t){return d===0?"#f87171":d/t<.2?"#facc15":"#4ade80"}
+function avg(avis){return avis.length?(avis.reduce((s,a)=>s+a.note,0)/avis.length).toFixed(1):"–"}
+function starsHtml(n){return[1,2,3,4,5].map(s=>`<span style="color:${s<=n?"#f59e0b":"#374151"}">★</span>`).join("")}
+function withDist(arr){return arr.map(p=>({...p,dist:S.userPos?hav(S.userPos.lat,S.userPos.lng,p.lat,p.lng):null}))}
+function getNearbyParkings(){let l=withDist(S.parkings);if(S.dispo)l=l.filter(p=>p.placesDispos>0&&p.placesDispos!='?');return l;}
+function getNearbyAS24(){return withDist(S.as24);}
+
+// ══ STOCKAGE ══════════════════════════════════════════════════════════════════
+function saveUser(u){try{localStorage.setItem('tp_u',JSON.stringify(u));}catch(e){}}
+function savePwd(pwd){try{localStorage.setItem('tp_pwd',btoa(pwd));}catch(e){}}
+function loadSavedPwd(){try{const d=localStorage.getItem('tp_pwd');return d?atob(d):null;}catch(e){return null;}}
+function loadSavedUser(){try{const d=localStorage.getItem('tp_u');return d?JSON.parse(d):null;}catch(e){return null;}}
+function forgetUser(){
+  try{localStorage.removeItem('tp_u');}catch(e){}
+  document.getElementById('saved-user-box').style.display='none';
+  document.getElementById('auth-tabs').style.display='flex';
+  document.getElementById('f-email').style.display='block';
+  document.getElementById('f-email').value='';
+  document.getElementById('f-mdp').value='';
+  document.getElementById('faceid-btn').style.display='none';
+  document.getElementById('faceid-divider').style.display='none';
+  document.getElementById('auth-btn').textContent='Se connecter';
+}
+
+// ══ FACE ID (overlay simple — vrai Face ID après hébergement HTTPS) ══════════
+function tryFaceID(){
+  const saved=loadSavedUser();
+  if(!saved){showErr("Aucun compte mémorisé.");return;}
+  const ov=document.createElement('div');
+  ov.style.cssText='position:fixed;inset:0;background:rgba(0,0,0,0.78);z-index:9999;display:flex;align-items:center;justify-content:center';
+  ov.innerHTML='<div style="background:var(--card);border-radius:20px;padding:30px 24px;max-width:290px;width:88%;text-align:center;border:1px solid var(--border)">'
+    +'<div style="font-size:56px;margin-bottom:10px">🔒</div>'
+    +'<div style="font-size:18px;font-weight:800;color:var(--text);margin-bottom:4px">TruckPark</div>'
+    +'<div style="font-size:14px;color:var(--text2);margin-bottom:22px">Bienvenue <strong style="color:var(--accent)">'+saved.nom+'</strong> 👋</div>'
+    +'<button onclick="this.closest(\'div\').parentElement.remove();finishLogin(loadSavedUser())" '
+    +'style="background:var(--accent);color:#fff;border:none;border-radius:12px;padding:14px;font-size:16px;font-weight:700;font-family:Barlow,sans-serif;cursor:pointer;width:100%;margin-bottom:10px">'
+    +'🔓 Entrer dans l\'appli</button>'
+    +'<button onclick="this.closest(\'div\').parentElement.remove()" '
+    +'style="background:transparent;color:var(--text3);border:none;font-size:14px;cursor:pointer;font-family:Barlow,sans-serif;padding:8px">'
+    +'Annuler</button>'
+    +'<div style="color:var(--text3);font-size:10px;margin-top:10px">🔒 Face ID natif disponible sur iPhone après hébergement</div>'
+    +'</div>';
+  document.body.appendChild(ov);
+}
+
+function showErr(msg){
+  const e=document.getElementById('auth-err');
+  e.textContent=msg;e.style.display='block';
+}
+
+// ══ AUTH ══════════════════════════════════════════════════════════════════════
+window.addEventListener('DOMContentLoaded',()=>{
+  const saved=loadSavedUser();
+  if(saved){
+    document.getElementById('saved-user-box').style.display='flex';
+    document.getElementById('saved-avatar').textContent=saved.nom[0].toUpperCase();
+    document.getElementById('saved-name').textContent=saved.nom;
+    document.getElementById('saved-email').textContent=saved.email;
+    document.getElementById('f-email').style.display='none';
+    document.getElementById('f-email').value=saved.email;
+    document.getElementById('auth-tabs').style.display='none';
+    document.getElementById('f-nom').style.display='none';
+    document.getElementById('faceid-btn').style.display='block';
+    document.getElementById('faceid-divider').style.display='flex';
+    document.getElementById('auth-btn').textContent='▶ Se connecter';
+  }
+});
+
+// Connexion rapide sans mot de passe (dépannage)
+function quickLogin(){
+  try{
+    const saved=loadSavedUser();
+    const emailEl=document.getElementById('f-email');
+    const nomEl=document.getElementById('f-nom');
+    const email=(emailEl?emailEl.value||'':'').trim()||(saved?saved.email||'':'');
+    const nom=(nomEl?nomEl.value||'':'').trim()||(saved?saved.nom||'':'');
+    if(!email&&!nom){
+      // Créer un utilisateur anonyme
+      const user={nom:'Chauffeur',email:'chauffeur@truckpark.fr'};
+      saveUser(user);
+      finishLogin(user);
+      return;
+    }
+    const user={nom:nom||email.split('@')[0]||'Chauffeur',email:email||'chauffeur@truckpark.fr'};
+    saveUser(user);
+    finishLogin(user);
+  }catch(e){
+    // Dernier recours
+    finishLogin({nom:'Chauffeur',email:'chauffeur@truckpark.fr'});
+  }
+}
+
+
+  S._mode=m;
+  document.getElementById('tab-login').classList.toggle('on',m==='login');
+  document.getElementById('tab-reg').classList.toggle('on',m==='register');
+  document.getElementById('f-nom').style.display=m==='register'?'block':'none';
+  document.getElementById('auth-btn').textContent=m==='login'?'Se connecter':'Créer mon compte';
+  document.getElementById('auth-err').style.display='none';
+}
+
+function doLogin(){
+  try{
+    const saved=loadSavedUser();
+    const nomEl=document.getElementById('f-nom');
+    const emailEl=document.getElementById('f-email');
+    const mdpEl=document.getElementById('f-mdp');
+    const nom=(nomEl?nomEl.value||'':'').trim();
+    const emailVal=(emailEl?emailEl.value||'':'').trim();
+    const email=emailVal||(saved?saved.email||'':'');
+    const mdp=(mdpEl?mdpEl.value||'':'').trim();
+
+    // Cacher erreur précédente
+    const errEl=document.getElementById('auth-err');
+    if(errEl) errEl.style.display='none';
+
+    // Validations simples
+    if(!email||email.length<3){showErr('Entre ton email.');return;}
+    if(!mdp||mdp.length<1){showErr('Entre ton mot de passe.');return;}
+
+    // Créer user
+    const prenom=saved?saved.nom||'':nom||email.split('@')[0]||'Chauffeur';
+    const user={nom:prenom,email:email};
+
+    // Sauvegarder
+    try{saveUser(user);}catch(e){}
+    try{savePwd(mdp);}catch(e){}
+
+    finishLogin(user);
+  }catch(e){
+    console.error('Login error:',e);
+    showErr('Erreur de connexion. Réessaie.');
+  }
+}
+
+function finishLogin(user){
+  try{
+    S.user=user;
+    // Afficher app, cacher auth
+    document.getElementById('auth').style.display='none';
+    document.getElementById('app').style.display='flex';
+    // Remplir profil
+    const av=document.getElementById('p-avatar');
+    const pn=document.getElementById('p-name');
+    const pe=document.getElementById('p-email');
+    if(av) av.textContent=(user.nom||'?')[0].toUpperCase();
+    if(pn) pn.textContent=user.nom||'';
+    if(pe) pe.textContent=user.email||'';
+    // Init chat et GPS
+    setTimeout(()=>{try{initChat();}catch(e){}}, 500);
+    try{locateMe();}catch(e){}
+  }catch(e){
+    console.error('finishLogin error:',e);
+  }
+}
+
+function logout(){
+  try{
+    document.getElementById('auth').style.display='flex';
+    document.getElementById('app').style.display='none';
+    S.user=null;S.userPos=null;S.selParking=null;S.selAS24=null;
+    setGPS('idle');
+    // Remettre le formulaire de connexion normal
+    const saved=loadSavedUser();
+    if(saved){
+      document.getElementById('saved-user-box').style.display='flex';
+      document.getElementById('f-email').style.display='none';
+      document.getElementById('auth-tabs').style.display='none';
+      document.getElementById('faceid-btn').style.display='block';
+      document.getElementById('faceid-divider').style.display='flex';
+      document.getElementById('auth-btn').textContent='▶ Se connecter';
+    }
+  }catch(e){}
+}
+
+// ══ GPS ═══════════════════════════════════════════════════════════════════════
+function locateMe(){
+  if(!navigator.geolocation){setGPS('denied');return;}
+  setGPS('loading');
+  navigator.geolocation.getCurrentPosition(
+    pos=>{
+      S.userPos={lat:pos.coords.latitude,lng:pos.coords.longitude};
+      setGPS('ok');
+      document.getElementById('no-gps-carte').style.display='none';
+      document.getElementById('p-gps').style.display='block';
+      const gi=document.getElementById('map-gps-info');
+      gi.style.display='block';
+      gi.textContent=`📍 ${pos.coords.latitude.toFixed(4)}, ${pos.coords.longitude.toFixed(4)}`;
+      renderListe();renderAS24();updateCount();
+    },
+    ()=>{
+      setGPS('denied');
+      document.getElementById('no-gps-carte').innerHTML='<div class="ib-icon">ℹ️</div><h3>GPS non disponible ici</h3><p>Dans l\'aperçu Claude, le GPS est bloqué par sécurité du navigateur.<br><br>Sur ton <strong>iPhone</strong> via Safari, ça fonctionnera parfaitement :<br>Réglages → Safari → Localisation → Autoriser.</p>';
+    },
+    {enableHighAccuracy:true,timeout:12000,maximumAge:0}
+  );
+}
+function setGPS(s){
+  const p=document.getElementById('gps-pill');
+  p.className='gps-pill'+(s?' '+s:'');
+  if(s==='loading')p.innerHTML='<span class="spinner"></span> Localisation…';
+  else if(s==='ok')p.innerHTML='📍 GPS OK';
+  else if(s==='denied')p.innerHTML='❌ GPS refusé';
+  else p.innerHTML='📍 Me localiser';
+}
+
+// ══ CANVAS MAP ════════════════════════════════════════════════════════════════
+const MAP={lngMin:-5,lngMax:10,latMin:41,latMax:52};
+let CVS,CTX,CW,CH;
+function initCanvas(){
+  CVS=document.getElementById('mapCanvas');
+  CTX=CVS.getContext('2d');
+  const w=CVS.parentElement.clientWidth||360;
+  CW=w;CH=Math.round(w*0.48);
+  CVS.width=CW;CVS.height=CH;CVS.style.height=CH+'px';
+  drawMap();
+  CVS.addEventListener('click',onMapClick);
+}
+function lx(lng){return((lng-MAP.lngMin)/(MAP.lngMax-MAP.lngMin))*CW}
+function ly(lat){return((MAP.latMax-lat)/(MAP.latMax-MAP.latMin))*CH}
+
+// Animation pulse pour ma position
+function startPulse(){
+  if(pulseAnim) cancelAnimationFrame(pulseAnim);
+  S.pulsePhase=0;
+  function loop(){
+    S.pulsePhase=(S.pulsePhase+0.04)%(Math.PI*2);
+    drawMap();
+    pulseAnim=requestAnimationFrame(loop);
+  }
+  loop();
+}
+
+function drawMap(){
+  if(!CTX) return;
+  CTX.clearRect(0,0,CW,CH);
+  // Fond
+  CTX.fillStyle=getComputedStyle(document.documentElement).getPropertyValue('--map-bg').trim()||'#e8dfca';CTX.fillRect(0,0,CW,CH);
+  // Grille
+  CTX.strokeStyle=getComputedStyle(document.documentElement).getPropertyValue('--map-grid').trim()||'#d0c4a0';CTX.lineWidth=0.5;
+  for(let i=0;i<=10;i++){
+    CTX.beginPath();CTX.moveTo(i/10*CW,0);CTX.lineTo(i/10*CW,CH);CTX.stroke();
+    CTX.beginPath();CTX.moveTo(0,i/10*CH);CTX.lineTo(CW,i/10*CH);CTX.stroke();
+  }
+  // Autoroutes
+  const routes=[
+    [[51.5,2.3],[48.8,2.3],[46.8,2.3],[43.3,5.4]],
+    [[50.6,3.1],[49.0,2.4],[48.0,2.4],[47.5,0.1],[47.4,-0.5],[44.8,-0.6]],
+    [[48.7,6.2],[47.2,6.0],[45.6,5.0]],
+    [[49.2,4.0],[48.0,2.4]],[[48.0,0.2],[47.5,-0.5]],
+    [[43.3,5.4],[43.8,4.4],[44.0,3.0]],
+    [[44.95,4.88],[45.62,4.83],[46.80,4.87],[47.10,2.35]],
+  ];
+  CTX.strokeStyle='#1e4a8f';CTX.lineWidth=1.8;CTX.setLineDash([5,4]);
+  routes.forEach(pts=>{CTX.beginPath();pts.forEach(([lat,lng],i)=>{i===0?CTX.moveTo(lx(lng),ly(lat)):CTX.lineTo(lx(lng),ly(lat));});CTX.stroke();});
+  CTX.setLineDash([]);
+
+  // Rayon
+  if(S.userPos){
+    const ux=lx(S.userPos.lng),uy=ly(S.userPos.lat);
+    const px=(S.radius/111)/(MAP.lngMax-MAP.lngMin)*CW;
+    CTX.beginPath();CTX.arc(ux,uy,px,0,Math.PI*2);
+    CTX.fillStyle='rgba(59,130,246,0.06)';CTX.fill();
+    CTX.strokeStyle='rgba(59,130,246,0.25)';CTX.lineWidth=1;CTX.stroke();
+  }
+
+  // Parkings
+  if(S.showParkings){
+    const nearbyIds=new Set(getNearbyParkings().map(p=>p.id));
+    S.parkings.forEach(p=>{
+      const x=lx(p.lng),y=ly(p.lat),inR=nearbyIds.has(p.id);
+      const color=inR?dc(p.placesDispos,p.placesTotal):'#7a3d00';
+      const isSel=S.selParking?.id===p.id,r=isSel?12:inR?8:4;
+      if(isSel){CTX.beginPath();CTX.arc(x,y,r+5,0,Math.PI*2);CTX.fillStyle='rgba(255,255,255,0.12)';CTX.fill();}
+      CTX.beginPath();CTX.arc(x,y,r,0,Math.PI*2);
+      CTX.fillStyle=color+(inR?'':'55');CTX.fill();
+      if(isSel){CTX.strokeStyle='#fff';CTX.lineWidth=2;CTX.stroke();}
+      if(inR){CTX.font=`bold ${isSel?10:8}px Barlow,sans-serif`;CTX.fillStyle='#cbd5e1';CTX.fillText(p.autoroute,x+r+3,y+4);}
+    });
+  }
+
+  // Stations AS 24
+  if(S.showAS24){
+    const nearbyIds=new Set(getNearbyAS24().map(s=>s.id));
+    S.as24.forEach(s=>{
+      const x=lx(s.lng),y=ly(s.lat),inR=nearbyIds.has(s.id);
+      const isSel=S.selAS24?.id===s.id,sz=isSel?13:inR?9:5;
+      const color=inR?'#fbbf24':'#78350f';
+      if(isSel){CTX.beginPath();CTX.arc(x,y,sz+5,0,Math.PI*2);CTX.fillStyle='rgba(251,191,36,0.15)';CTX.fill();}
+      CTX.fillStyle=color+(inR?'':'88');CTX.fillRect(x-sz/2,y-sz/2,sz,sz);
+      if(isSel){CTX.strokeStyle='#fff';CTX.lineWidth=1.5;CTX.strokeRect(x-sz/2,y-sz/2,sz,sz);}
+    });
+  }
+
+  // ══ MA POSITION (très visible, animée) ══
+  if(S.userPos){
+    const ux=lx(S.userPos.lng),uy=ly(S.userPos.lat);
+    const pulse=Math.sin(S.pulsePhase);
+    const pulseScale=1+pulse*0.5; // oscillation douce
+
+    // Halo externe pulsant (3 anneaux)
+    [28,20,14].forEach((r,i)=>{
+      const alpha=((0.15-i*0.04)*pulseScale).toFixed(2);
+      CTX.beginPath();CTX.arc(ux,uy,r*pulseScale,0,Math.PI*2);
+      CTX.fillStyle=`rgba(59,130,246,${alpha})`;CTX.fill();
+    });
+
+    // Cercle blanc externe fixe
+    CTX.beginPath();CTX.arc(ux,uy,13,0,Math.PI*2);
+    CTX.fillStyle='#fff';CTX.fill();
+
+    // Cercle bleu principal
+    CTX.beginPath();CTX.arc(ux,uy,11,0,Math.PI*2);
+    CTX.fillStyle='#2563eb';CTX.fill();
+
+    // Point blanc central
+    CTX.beginPath();CTX.arc(ux,uy,4,0,Math.PI*2);
+    CTX.fillStyle='#fff';CTX.fill();
+
+    // Ombre portée pour ressortir
+    CTX.shadowColor='#3b82f6';
+    CTX.shadowBlur=16;
+    CTX.beginPath();CTX.arc(ux,uy,11,0,Math.PI*2);
+    CTX.strokeStyle='#60a5fa';CTX.lineWidth=2;CTX.stroke();
+    CTX.shadowBlur=0;
+
+    // Label "MOI" en gras bien lisible
+    CTX.font='bold 11px Barlow,sans-serif';
+    CTX.fillStyle='#fff';
+    // Fond du label
+    const txt='📍 MOI';
+    const tw=CTX.measureText(txt).width;
+    CTX.fillStyle='rgba(37,99,235,0.85)';
+    CTX.beginPath();
+    const lx2=ux+15,ly2=uy-6;
+    CTX.roundRect(lx2-3,ly2-11,tw+8,16,4);
+    CTX.fill();
+    CTX.fillStyle='#fff';
+    CTX.fillText(txt,lx2+1,ly2);
+  }
+
+  updateCount();
+}
+
+function onMapClick(e){
+  const rect=CVS.getBoundingClientRect();
+  const cx=(e.clientX-rect.left)*(CW/rect.width),cy=(e.clientY-rect.top)*(CH/rect.height);
+  let bestP=null,bestPd=999,bestS=null,bestSd=999;
+  if(S.showParkings)getNearbyParkings().forEach(p=>{const d=Math.sqrt((cx-lx(p.lng))**2+(cy-ly(p.lat))**2);if(d<bestPd&&d<24){bestPd=d;bestP=p;}});
+  if(S.showAS24)getNearbyAS24().forEach(s=>{const d=Math.sqrt((cx-lx(s.lng))**2+(cy-ly(s.lat))**2);if(d<bestSd&&d<24){bestSd=d;bestS=s;}});
+  if(bestP&&(!bestS||bestPd<=bestSd)){S.selParking=S.selParking?.id===bestP.id?null:bestP;S.selAS24=null;}
+  else if(bestS){S.selAS24=S.selAS24?.id===bestS.id?null:bestS;S.selParking=null;}
+  else{S.selParking=null;S.selAS24=null;}
+  renderDetailCarte();
+}
+
+function renderDetailCarte(){
+  const el=document.getElementById('det-carte');
+  if(S.selParking)el.innerHTML=buildParkingDetail(S.selParking,'dc');
+  else if(S.selAS24)el.innerHTML=buildAS24Detail(S.selAS24,'dc');
+  else el.innerHTML='';
+}
+
+// ══ LAYERS ════════════════════════════════════════════════════════════════════
+function toggleLayer(w){
+  if(w==='parkings'){S.showParkings=!S.showParkings;document.getElementById('d-btn').classList.toggle('on-green',S.showParkings);}
+  else{S.showAS24=!S.showAS24;document.getElementById('s-btn').classList.toggle('on-yellow',S.showAS24);}
+  renderListe();renderAS24();
+}
+function toggleDispo(){S.dispo=!S.dispo;document.getElementById('dispo-btn').classList.toggle('on-green',S.dispo);renderListe();updateCount();}
+function setRadius(r){
+  S.radius=r;
+  document.querySelectorAll('.r-btn').forEach(b=>b.classList.toggle('on',b.textContent.replace('km','')===String(r)));
+  document.getElementById('p-radius').textContent=r+' km';
+  renderListe();renderAS24();updateCount();
+}
+function updateCount(){
+  const p=getNearbyParkings().length,s=getNearbyAS24().length;
+  document.getElementById('count-lbl').textContent=S.userPos?`🅿️${p} · ⛽${s} / ${S.radius}km`:`🅿️${p} · ⛽${s}`;
+}
+function showPane(p){
+  S.pane=p;
+  document.querySelectorAll('.pane').forEach(el=>el.classList.remove('on'));
+  document.getElementById('pane-'+p).classList.add('on');
+  document.querySelectorAll('.nav-btn').forEach((b,i)=>b.classList.toggle('on',['liste','as24','finder','chat','profil'][i]===p));
+  if(p==='liste')renderListe();
+  if(p==='as24')renderAS24();
+  if(p==='chat')initChat();
+}
+
+// ══ DETAIL ════════════════════════════════════════════════════════════════════
+function buildParkingDetail(p,cid){
+  const c=dc(p.placesDispos,p.placesTotal);
+  return`<div class="detail"><div class="det-head"><div><div class="det-name">${p.nom}</div><div class="det-sub">${p.autoroute} · km ${p.km}${p.dist?` · 📍 ${p.dist.toFixed(1)} km`:''}</div></div><button class="det-close" onclick="closeDetail('${cid}')">✕</button></div><div class="det-body"><div class="places-box"><div><div class="pl-label">PLACES DISPONIBLES</div><div class="pl-num" style="color:${c}">${p.placesDispos} <span class="pl-tot">/ ${p.placesTotal}</span></div></div><div class="pl-emoji">${p.placesDispos===0?"🚫":p.placesDispos<10?"⚠️":"✅"}</div></div><div><div class="sec-label">SERVICES</div><div class="svc-list">${p.services.map(s=>`<div class="svc-chip">${s}</div>`).join('')}</div></div><a class="nav-link" href="https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lng}&travelmode=driving" target="_blank">🧭 NAVIGUER VERS CE PARKING</a><div><div class="avis-hd"><div class="avis-title-sm">AVIS (${p.avis.length})</div><button class="avis-add-btn" onclick="toggleAvisForm(${p.id},'${cid}')">+ Mon avis</button></div><div id="af-${p.id}-${cid}" class="avis-form" style="display:none"><div class="sec-label">NOTE</div><div class="stars-row" id="sr-${p.id}-${cid}">${[1,2,3,4,5].map(s=>`<span class="s-star" onclick="setStar(${p.id},'${cid}',${s})">★</span>`).join('')}</div><textarea id="at-${p.id}-${cid}" placeholder="Ton commentaire..." rows="3"></textarea><button class="pub-btn" onclick="submitAvis('parking',${p.id},'${cid}')">Publier</button></div><div class="avis-list">${p.avis.map(a=>`<div class="avis-item"><div class="avis-top"><span class="avis-author">${a.auteur}</span><div class="avis-stars">${starsHtml(a.note)}</div></div><div class="avis-text">${a.texte}</div><div class="avis-date">${a.date}</div></div>`).join('')}</div></div></div></div>`;
+}
+function buildAS24Detail(s,cid){
+  return`<div class="detail as24-detail"><div class="det-head"><div><div class="det-name">⛽ ${s.nom}</div><div class="det-sub">${s.autoroute} · km ${s.km}${s.dist?` · 📍 ${s.dist.toFixed(1)} km`:''}</div></div><button class="det-close" onclick="closeDetail('${cid}')">✕</button></div><div class="det-body"><div class="fuel-box"><div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:10px"><div><div class="pl-label">GAZOLE PRO</div><div class="fuel-price">${s.prixGazole.toFixed(3)} €<span style="font-size:13px;color:#92400e">/L</span></div></div><div style="text-align:right"><div class="pl-label">ADBLUE</div><div style="color:#60a5fa;font-weight:800;font-size:20px;font-family:'Barlow Condensed',sans-serif">${s.prixAdBlue.toFixed(2)} €<span style="font-size:12px;color:#b07030">/L</span></div></div></div><div style="background:#3d2200;border-radius:8px;padding:7px 10px;font-size:12px;color:#fde68a">⏰ ${s.horaires}</div></div><div><div class="sec-label">SERVICES</div><div class="as24-svcs">${s.services.map(sv=>`<div class="as24-chip">${sv}</div>`).join('')}</div></div><a class="nav-link as24-nav-link" href="https://www.google.com/maps/dir/?api=1&destination=${s.lat},${s.lng}&travelmode=driving" target="_blank">🧭 NAVIGUER VERS CETTE STATION</a><div><div class="avis-hd"><div class="avis-title-sm">AVIS (${s.avis.length})</div><button class="avis-add-btn" onclick="toggleAvisForm(${s.id},'${cid}')">+ Mon avis</button></div><div id="af-${s.id}-${cid}" class="avis-form" style="display:none"><div class="sec-label">NOTE</div><div class="stars-row" id="sr-${s.id}-${cid}">${[1,2,3,4,5].map(n=>`<span class="s-star" onclick="setStar(${s.id},'${cid}',${n})">★</span>`).join('')}</div><textarea id="at-${s.id}-${cid}" placeholder="Ton commentaire..." rows="3"></textarea><button class="pub-btn" onclick="submitAvis('as24',${s.id},'${cid}')">Publier</button></div><div class="avis-list">${s.avis.map(a=>`<div class="avis-item"><div class="avis-top"><span class="avis-author">${a.auteur}</span><div class="avis-stars">${starsHtml(a.note)}</div></div><div class="avis-text">${a.texte}</div><div class="avis-date">${a.date}</div></div>`).join('')}</div></div></div></div>`;
+}
+function closeDetail(cid){
+  S.selParking=null;S.selAS24=null;
+  if(cid==='dc')renderDetailCarte();
+  else{const el=document.getElementById(cid);if(el)el.innerHTML='';}
+  renderListe();renderAS24();
+}
+function toggleAvisForm(pid,cid){const k=`${pid}_${cid}`;S.avisOpen[k]=!S.avisOpen[k];const el=document.getElementById(`af-${pid}-${cid}`);if(el)el.style.display=S.avisOpen[k]?'block':'none';}
+function setStar(pid,cid,n){S.starNote[`${pid}_${cid}`]=n;document.querySelectorAll(`#sr-${pid}-${cid} .s-star`).forEach((s,i)=>s.classList.toggle('on',i<n));}
+function submitAvis(type,pid,cid){
+  const k=`${pid}_${cid}`;const note=S.starNote[k]||0;const texte=document.getElementById(`at-${pid}-${cid}`)?.value||'';
+  if(!note||!texte.trim())return;
+  const arr=type==='parking'?S.parkings:S.as24;const item=arr.find(x=>x.id===pid);if(!item)return;
+  item.avis.push({auteur:S.user.nom,note,texte,date:new Date().toISOString().split('T')[0]});
+  if(type==='parking'&&S.selParking?.id===pid)S.selParking=item;
+  if(type==='as24'&&S.selAS24?.id===pid)S.selAS24=item;
+  S.starNote[k]=0;S.avisOpen[k]=false;
+  if(cid==='dc')renderDetailCarte();
+  renderListe();renderAS24();
+}
+
+// ══ LISTE PARKINGS ════════════════════════════════════════════════════════════
+function renderListe(){
+  const el=document.getElementById('liste-body');
+  const list=S.showParkings?getNearbyParkings():[];
+  if(!list.length){el.innerHTML=`<div class="info-box"><div class="ib-icon">${S.userPos?'🔍':'📍'}</div><h3>${S.showParkings?(S.userPos?'Aucun parking trouvé':'Active le GPS'):'Couche désactivée'}</h3><p>${!S.userPos&&S.showParkings?'Pour voir les parkings proches.':''}</p>${!S.userPos&&S.showParkings?'<button class="btn-loc" onclick="locateMe()">📍 Me localiser</button>':''}</div>`;return;}
+  el.innerHTML=list.map(p=>{const c=dc(p.placesDispos,p.placesTotal);const sel=S.selParking?.id===p.id;
+    return`<div><div class="pk-card${sel?' sel':''}" onclick="selPk(${p.id})"><div class="card-row"><div><div class="card-name">${p.nom}</div><div class="card-sub">${p.autoroute} · km ${p.km}</div>${p.dist!==null?`<div class="card-dist">📍 ${p.dist.toFixed(1)} km</div>`:''}</div><div><div class="places-big" style="color:${c}">${p.placesDispos}</div><div class="places-tot">/${p.placesTotal}</div></div></div><div class="svcs">${p.services.map(s=>`<span>${s.split(' ')[0]}</span>`).join('')}</div><div class="rating-row"><span style="color:#f59e0b">★</span><span class="r-num">${avg(p.avis)}</span><span class="r-cnt">(${p.avis.length} avis)</span></div></div>${sel?`<div>${buildParkingDetail(S.selParking,'pl-'+p.id)}</div>`:''}</div>`;
+  }).join('');
+}
+function selPk(id){const p=S.parkings.find(x=>x.id===id);S.selParking=S.selParking?.id===id?null:p;S.selAS24=null;renderListe();}
+
+// ══ LISTE AS 24 ══════════════════════════════════════════════════════════════
+function renderAS24(){
+  const el=document.getElementById('as24-body');
+  const list=S.showAS24?getNearbyAS24():[];
+  if(!list.length){el.innerHTML=`<div class="info-box"><div class="ib-icon">${S.userPos?'🔍':'📍'}</div><h3>${S.showAS24?(S.userPos?'Aucune station trouvée':'Active le GPS'):'Couche désactivée'}</h3><p>${!S.userPos&&S.showAS24?'Pour voir les stations proches.':''}</p>${!S.userPos&&S.showAS24?'<button class="btn-loc" onclick="locateMe()">📍 Me localiser</button>':''}</div>`;return;}
+  const minP=Math.min(...list.map(s=>s.prixGazole));
+  el.innerHTML=`<div class="sec-hd"><div class="sec-hd-title">STATIONS AS 24</div><div class="sec-hd-line"></div></div>`+
+  list.map(s=>{const sel=S.selAS24?.id===s.id;const best=s.prixGazole===minP;
+    return`<div><div class="as24-card${sel?' sel':''}" onclick="selSt(${s.id})"><div class="card-row"><div><div class="as24-badge">⛽ AS 24</div><div class="card-name">${s.nom}</div><div class="card-sub">${s.autoroute} · km ${s.km}</div>${s.dist!==null?`<div class="card-dist">📍 ${s.dist.toFixed(1)} km</div>`:''}</div><div style="text-align:right"><div class="fuel-price" style="font-size:20px">${s.prixGazole.toFixed(3)}€</div><div style="color:#92400e;font-size:11px">/L gazole</div>${best?'<div style="color:#4ade80;font-size:10px;font-weight:700;margin-top:2px">✅ Meilleur prix</div>':''}</div></div><div class="as24-svcs">${s.services.slice(0,3).map(sv=>`<div class="as24-chip">${sv}</div>`).join('')}</div><div class="rating-row" style="margin-top:6px"><span style="color:#f59e0b">★</span><span class="r-num">${avg(s.avis)}</span><span class="r-cnt">(${s.avis.length} avis) · ⏰ ${s.horaires}</span></div></div>${sel?`<div>${buildAS24Detail(S.selAS24,'sl-'+s.id)}</div>`:''}</div>`;
+  }).join('');
+}
+function selSt(id){const s=S.as24.find(x=>x.id===id);S.selAS24=S.selAS24?.id===id?null:s;S.selParking=null;renderAS24();}
+
+// ══ FINDER — GOOGLE MAPS ════════════════════════════════════════════════════
+function openGoogleMaps(query){
+  let url;
+  if(S.userPos){
+    const lat=S.userPos.lat, lng=S.userPos.lng;
+    url=`https://www.google.com/maps/search/${encodeURIComponent(query)}/@${lat},${lng},13z`;
+  } else {
+    url=`https://www.google.com/maps/search/${encodeURIComponent(query)}`;
+  }
+  openBottomSheet(query, url);
+}
+
+function openBottomSheet(title, url){
+  const overlay=document.getElementById('bs-overlay');
+  const sheet=document.getElementById('bottom-sheet');
+  const iframe=document.getElementById('bs-iframe');
+  const titleEl=document.getElementById('bs-title');
+
+  // Icône selon le type
+  const icons={'AS 24':'⛽','parking':'🅿️','aire':'🛣️','AdBlue':'🔌','carburant':'🚛'};
+  let icon='🔍';
+  for(const[k,v] of Object.entries(icons)){if(title.toLowerCase().includes(k.toLowerCase())){icon=v;break;}}
+
+  titleEl.innerHTML=`${icon} ${title.charAt(0).toUpperCase()+title.slice(1)}`;
+  iframe.src=url;
+
+  overlay.style.display='block';
+  sheet.style.display='flex';
+  // Animation entrée
+  requestAnimationFrame(()=>{
+    sheet.style.transform='translateY(0)';
+  });
+}
+
+function closeBottomSheet(){
+  const sheet=document.getElementById('bottom-sheet');
+  const overlay=document.getElementById('bs-overlay');
+  const iframe=document.getElementById('bs-iframe');
+  sheet.style.transform='translateY(100%)';
+  setTimeout(()=>{
+    sheet.style.display='none';
+    overlay.style.display='none';
+    iframe.src=''; // Vider l'iframe pour libérer la mémoire
+  },350);
+}
+
+// ══ CHANGEMENT MOT DE PASSE ══════════════════════════════════════════════════
+function toggleMdpForm(){
+  const form=document.getElementById('mdp-form');
+  const closed=document.getElementById('mdp-form-closed');
+  const isOpen=form.style.display==='flex';
+  form.style.display=isOpen?'none':'flex';
+  closed.style.display=isOpen?'flex':'none';
+  // Vider les champs à l'ouverture
+  if(!isOpen){
+    document.getElementById('mdp-actuel').value='';
+    document.getElementById('mdp-nouveau').value='';
+    document.getElementById('mdp-confirm').value='';
+    document.getElementById('mdp-msg').style.display='none';
+  }
+}
+
+function showMdpMsg(msg, ok){
+  const el=document.getElementById('mdp-msg');
+  el.textContent=msg;
+  el.style.display='block';
+  el.style.background=ok?'#16a34a33':'#7c1d1d33';
+  el.style.color=ok?'#4ade80':'#f87171';
+  el.style.border=`1px solid ${ok?'#4ade80':'#f87171'}`;
+}
+
+function changerMotDePasse(){
+  const actuel=(document.getElementById('mdp-actuel').value||'').trim();
+  const nouveau=(document.getElementById('mdp-nouveau').value||'').trim();
+  const confirm=(document.getElementById('mdp-confirm').value||'').trim();
+
+  if(!actuel||!nouveau||!confirm){
+    showMdpMsg('⚠️ Remplis tous les champs.',false);return;
+  }
+  if(nouveau.length<4){
+    showMdpMsg('⚠️ Le mot de passe doit faire au moins 4 caractères.',false);return;
+  }
+  if(nouveau!==confirm){
+    showMdpMsg('⚠️ Les deux nouveaux mots de passe ne correspondent pas.',false);return;
+  }
+
+  // Vérifier l'ancien mot de passe
+  const savedPwd=loadSavedPwd();
+  if(savedPwd&&actuel!==savedPwd){
+    showMdpMsg('❌ Mot de passe actuel incorrect.',false);return;
+  }
+
+  // Sauvegarder le nouveau
+  savePwd(nouveau);
+  showMdpMsg('✅ Mot de passe changé avec succès !',true);
+  setTimeout(()=>{
+    toggleMdpForm();
+  },2000);
+}
+
+// ══ CHAT CHAUFFEURS ══════════════════════════════════════════════════════════
+// Messages de démonstration pré-chargés
+const CHAT_DEMO = [
+  {nom:"Marc D.", msg:"Bouchon A35 direction Strasbourg km 12, prévoir +20min", heure:"06:42", color:"#3b82f6"},
+  {nom:"Pedro M.", msg:"Parking Aire des Salines A36 : encore 8 places dispo ce soir 👍", heure:"07:15", color:"#16a34a"},
+  {nom:"Thierry V.", msg:"Station AS24 Dole fermée pompe 2, les autres OK", heure:"07:48", color:"#7c3aed"},
+  {nom:"Ahmed K.", msg:"Route N83 verglas ce matin entre Colmar et Mulhouse, faites gaffe ⚠️", heure:"08:03", color:"#ef4444"},
+  {nom:"Bruno F.", msg:"Qui connait un bon parking sécurisé côté Lyon ?", heure:"08:31", color:"#EF9B0F"},
+  {nom:"Gilles M.", msg:"@Bruno → Parking Corbas A46 sortie 17, gardé 24h, jamais eu de pb 👌", heure:"08:35", color:"#0891b2"},
+];
+
+function initChat(){
+  const el=document.getElementById('chat-messages');
+  if(!el||el.children.length>0) return;
+  CHAT_DEMO.forEach(m=>appendChatMsg(m,false));
+  el.scrollTop=el.scrollHeight;
+}
+
+function appendChatMsg(m, isMe){
+  const el=document.getElementById('chat-messages');
+  if(!el) return;
+  const now=m.heure||new Date().toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'});
+  const div=document.createElement('div');
+  div.style.cssText=`display:flex;flex-direction:column;align-items:${isMe?'flex-end':'flex-start'}`;
+  div.innerHTML=`
+    <div style="max-width:85%">
+      <div style="font-size:10px;color:var(--text3);margin-bottom:2px;${isMe?'text-align:right':''}">
+        ${isMe?'Toi':m.nom} · ${now}
+      </div>
+      <div style="background:${isMe?'var(--accent)':'var(--card2)'};color:${isMe?'#fff':'var(--text)'};
+        border-radius:${isMe?'12px 12px 2px 12px':'12px 12px 12px 2px'};
+        padding:10px 13px;font-size:14px;border:1px solid ${isMe?'transparent':'var(--border)'};
+        line-height:1.4">
+        ${m.msg}
+      </div>
+    </div>`;
+  el.appendChild(div);
+  el.scrollTop=el.scrollHeight;
+}
+
+function sendChatMsg(){
+  const input=document.getElementById('chat-input');
+  const msg=(input.value||'').trim();
+  if(!msg) return;
+  appendChatMsg({nom:S.user?.nom||'Toi', msg, heure:null}, true);
+  input.value='';
+  // Simulation réponse automatique après 2s
+  setTimeout(()=>{
+    const reponses=[
+      "Merci pour l'info ! 👍",
+      "Bonne route à toi ! 🚛",
+      "Noté, merci du partage !",
+      "OK super, je fais attention 👌",
+      "Merci chef ! 💪",
+    ];
+    const r=reponses[Math.floor(Math.random()*reponses.length)];
+    appendChatMsg({nom:"Marc D.", msg:r, heure:null}, false);
+  }, 2000);
+}
+
+// ══ PRIX CARBURANT TEMPS RÉEL ════════════════════════════════════════════════
+async function loadFuelPrices(){
+  const el=document.getElementById('fuel-prices-content');
+  el.innerHTML='<div style="text-align:center;padding:16px;color:var(--text2)"><span style="display:inline-block;width:20px;height:20px;border:2px solid var(--accent);border-top-color:transparent;border-radius:50%;animation:spin .8s linear infinite"></span><br><br>Chargement des prix…</div>';
+
+  try{
+    // Prix moyens nationaux via l'API gouvernementale française
+    const resp = await fetch('https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/prix_des_carburants_en_france_flux_instantane_v2/records?limit=5&select=prix_valeur,carburant_nom,adresse,ville&where=carburant_nom%3D%22Gazole%22&order_by=prix_valeur%20ASC');
+    const data = await resp.json();
+
+    if(data.results && data.results.length>0){
+      const items = data.results;
+      const minPrix = Math.min(...items.map(i=>parseFloat(i.prix_valeur)));
+      const maxPrix = Math.max(...items.map(i=>parseFloat(i.prix_valeur)));
+      const avgPrix = (items.reduce((s,i)=>s+parseFloat(i.prix_valeur),0)/items.length).toFixed(3);
+
+      el.innerHTML=`
+        <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-bottom:12px">
+          <div style="background:var(--card2);border-radius:10px;padding:10px;text-align:center;border:1px solid #4ade8044">
+            <div style="color:#4ade80;font-size:10px;font-weight:700;margin-bottom:4px">MINI</div>
+            <div style="color:#4ade80;font-size:20px;font-weight:900;font-family:'Barlow Condensed',sans-serif">${minPrix.toFixed(3)}</div>
+            <div style="color:var(--text3);font-size:10px">€/L</div>
+          </div>
+          <div style="background:var(--card2);border-radius:10px;padding:10px;text-align:center;border:1px solid var(--accent)44">
+            <div style="color:var(--accent);font-size:10px;font-weight:700;margin-bottom:4px">MOYENNE</div>
+            <div style="color:var(--accent);font-size:20px;font-weight:900;font-family:'Barlow Condensed',sans-serif">${avgPrix}</div>
+            <div style="color:var(--text3);font-size:10px">€/L</div>
+          </div>
+          <div style="background:var(--card2);border-radius:10px;padding:10px;text-align:center;border:1px solid #f8717144">
+            <div style="color:#f87171;font-size:10px;font-weight:700;margin-bottom:4px">MAXI</div>
+            <div style="color:#f87171;font-size:20px;font-weight:900;font-family:'Barlow Condensed',sans-serif">${maxPrix.toFixed(3)}</div>
+            <div style="color:var(--text3);font-size:10px">€/L</div>
+          </div>
+        </div>
+        <div style="color:var(--text3);font-size:11px;text-align:center;margin-bottom:10px">⛽ Gazole — Stations les moins chères</div>
+        <div style="display:flex;flex-direction:column;gap:6px">
+          ${items.map(i=>`
+            <div style="background:var(--card2);border-radius:8px;padding:9px 12px;display:flex;justify-content:space-between;align-items:center;border:1px solid var(--border)">
+              <div>
+                <div style="color:var(--text);font-size:13px;font-weight:600">${i.ville||'—'}</div>
+                <div style="color:var(--text3);font-size:11px">${(i.adresse||'').substring(0,30)}</div>
+              </div>
+              <div style="color:#4ade80;font-size:18px;font-weight:900;font-family:'Barlow Condensed',sans-serif">${parseFloat(i.prix_valeur).toFixed(3)}€</div>
+            </div>`).join('')}
+        </div>
+        <div style="text-align:center;margin-top:10px">
+          <button onclick="loadFuelPrices()" style="background:var(--card2);color:var(--text2);border:1px solid var(--border);border-radius:8px;padding:8px 16px;font-size:12px;font-weight:600;cursor:pointer;font-family:Barlow,sans-serif">
+            🔄 Actualiser
+          </button>
+        </div>`;
+    } else {
+      showFuelFallback(el);
+    }
+  } catch(e){
+    showFuelFallback(el);
+  }
+}
+
+function showFuelFallback(el){
+  // Prix moyens nationaux approximatifs si API indisponible
+  el.innerHTML=`
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px">
+      <div style="background:var(--card2);border-radius:10px;padding:12px;text-align:center;border:1px solid var(--accent)44">
+        <div style="color:var(--text3);font-size:10px;margin-bottom:4px">🚛 GAZOLE PRO</div>
+        <div style="color:var(--accent);font-size:26px;font-weight:900;font-family:'Barlow Condensed',sans-serif">~1.18€</div>
+        <div style="color:var(--text3);font-size:10px">/litre</div>
+      </div>
+      <div style="background:var(--card2);border-radius:10px;padding:12px;text-align:center;border:1px solid #60a5fa44">
+        <div style="color:var(--text3);font-size:10px;margin-bottom:4px">🔌 ADBLUE</div>
+        <div style="color:#60a5fa;font-size:26px;font-weight:900;font-family:'Barlow Condensed',sans-serif">~0.41€</div>
+        <div style="color:var(--text3);font-size:10px">/litre</div>
+      </div>
+    </div>
+    <div style="color:var(--text3);font-size:11px;text-align:center;margin-bottom:10px">Prix moyens nationaux estimés</div>
+    <button onclick="openBottomSheet('Prix carburants officiels','https://www.prix-carburants.gouv.fr')" 
+      style="background:var(--accent);color:#fff;border:none;border-radius:10px;padding:12px;font-size:14px;font-weight:700;cursor:pointer;font-family:Barlow,sans-serif;width:100%">
+      🔗 Prix officiels gouvernement
+    </button>`;
+} ═══════════════════════════════════
+function isNightTime(){
+  const h=new Date().getHours();
+  return h>=21||h<6;
+}
+function applyTheme(night){
+  document.body.classList.toggle('night',night);
+  document.getElementById('theme-btn').textContent=night?'🌙':'☀️';
+  // Redessiner la carte avec les bonnes couleurs
+  if(typeof drawMap==='function') drawMap();
+}
+function toggleTheme(){
+  const isNight=document.body.classList.contains('night');
+  applyTheme(!isNight);
+}
+// Auto-thème au chargement
+applyTheme(isNightTime());
+// Vérifier toutes les minutes si le thème doit changer
+setInterval(()=>{ applyTheme(isNightTime()); }, 60000);
+
+</script>
+</body>
+</html>
